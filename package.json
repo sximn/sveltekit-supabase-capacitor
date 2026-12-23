@@ -21,7 +21,7 @@
 		"setup": "node scripts/setup.ts"
 	},
 	"devDependencies": {
-		"@capacitor/cli": "^8.5.3",
+		"@capacitor/cli": "^9.0.0",
 		"@supabase/supabase-js": "^2.118.0",
 		"@sveltejs/adapter-static": "^4.0.0",
 		"@sveltejs/kit": "^3.0.0",
@@ -37,11 +37,11 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"dependencies": {
-		"@capacitor/android": "^8.5.3",
-		"@capacitor/app": "^8.1.2",
-		"@capacitor/browser": "^8.0.5",
-		"@capacitor/core": "^8.5.3",
-		"@capacitor/ios": "^8.5.3"
+		"@capacitor/android": "^9.0.0",
+		"@capacitor/app": "^9.0.0",
+		"@capacitor/browser": "^9.0.0",
+		"@capacitor/core": "^9.0.0",
+		"@capacitor/ios": "^9.0.0"
 	},
 	"license": "MIT",
 	"engines": {
